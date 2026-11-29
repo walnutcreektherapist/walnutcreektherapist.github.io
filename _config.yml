@@ -85,6 +85,16 @@ plugins:
   - jekyll-sitemap
 exclude:
   - README.md
+  - APPLY-NOTES.md
+  - Gemfile
+  - Gemfile.lock
+
+# Keep the video-session redirect out of sitemap.xml (it is already noindex).
+defaults:
+  - scope:
+      path: "video"
+    values:
+      sitemap: false
 
 # Legal-name disclosure (CAMFT). Leave blank until the court approves your name change.
 # When approved, set to "Matthew Lindgren" and a discreet footer line appears.
