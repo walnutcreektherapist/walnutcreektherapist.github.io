@@ -97,6 +97,9 @@ defaults:
     values:
       sitemap: false
 
+# Effective date shown on /privacy/ and /text-messaging/. Update it whenever you change either page.
+privacy_effective_date: "December 3, 2026"
+
 # Legal-name disclosure (CAMFT). Leave blank until the court approves your name change.
 # When approved, set to "Matthew Lindgren" and a discreet footer line appears.
 legal_name: ""
