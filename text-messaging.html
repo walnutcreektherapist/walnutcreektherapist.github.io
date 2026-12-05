@@ -17,6 +17,9 @@ permalink: /text-messaging/
 <section class="band">
   <div class="wrap prose policy">
     <h2>The program</h2>
+    <p><strong>Campaign name:</strong> {{ site.sms_campaign_name }}<br>
+    <strong>Sender:</strong> {{ site.title }}, texting from {{ site.phone }}<br>
+    <strong>Customer care:</strong> call {{ site.phone }} or reply HELP</p>
     <p>{{ site.title }} ({{ site.corporation }}) sends text messages from <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a> to clients and prospective clients who have agreed to receive them. Messages are about your care and scheduling only:</p>
     <ul>
       <li>appointment reminders and confirmations;</li>
@@ -38,8 +41,8 @@ permalink: /text-messaging/
     <h2 id="stop">How to opt out</h2>
     <p>Reply <strong>STOP</strong> to any message to stop receiving texts. You&rsquo;ll get one message confirming you&rsquo;ve been unsubscribed, and no more texts after that. You can also tell us in person or by phone. To start again, reply <strong>START</strong> or tell us.</p>
 
-    <h2>Help</h2>
-    <p>Reply <strong>HELP</strong> to any message for help, or call <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a>.</p>
+    <h2 id="help">Customer care</h2>
+    <p>Reply <strong>HELP</strong> to any message for help, or call <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a> (weekdays, 9am to 5:45pm). You can also write to {{ site.title }}, {{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}.</p>
 
     <h2>Not for emergencies</h2>
     <p>Text messages are not monitored around the clock. If you are in crisis, call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline) or call <strong>911</strong>.</p>
