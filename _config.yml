@@ -100,7 +100,7 @@ defaults:
 # Effective date shown on /privacy/ and /text-messaging/. Update it whenever you change either page.
 privacy_effective_date: "December 3, 2026"
 # Must match the campaign name registered with Notifyre (10DLC).
-sms_campaign_name: "Walnut Creek Therapists Appointment Reminders"
+sms_campaign_name: "Walnut Creek Therapists Appointment and Document Reminders"
 
 # Legal-name disclosure (CAMFT). Leave blank until the court approves your name change.
 # When approved, set to "Matthew Lindgren" and a discreet footer line appears.
