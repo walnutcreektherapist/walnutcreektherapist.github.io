@@ -1,7 +1,7 @@
 <section class="lic-band" id="license">
   <div class="wrap">
     {% assign legal_last = site.legal_name | split: " " | last %}<p class="eyebrow">License</p>
-    <p class="lic-text"><strong>{{ site.therapist_name }}{% if site.legal_name and site.legal_name != "" %} ({{ legal_last }}){% endif %}</strong> is a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.</p>
+    <p class="lic-text">{% if site.legal_name and site.legal_name != "" %}<strong>{{ site.therapist_name }}</strong> is my professional name; my license is held under my legal surname, {{ legal_last }}. I'm a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.{% else %}I'm <strong>{{ site.therapist_name }}</strong>, a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.{% endif %}</p>
     {% if site.license_verify_url %}<p class="lic-more"><a href="{{ site.license_verify_url }}" target="_blank" rel="noopener">Verify this license with the California Board of Behavioral Sciences →</a></p>{% endif %}
   </div>
 </section>
