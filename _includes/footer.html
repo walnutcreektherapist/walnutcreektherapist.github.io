@@ -1,6 +1,12 @@
+<section class="lic-band" id="license">
+  <div class="wrap">
+    {% assign legal_last = site.legal_name | split: " " | last %}<p class="eyebrow">License</p>
+    <p class="lic-text"><strong>{{ site.therapist_name }}{% if site.legal_name and site.legal_name != "" %} ({{ legal_last }}){% endif %}</strong> is a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.</p>
+    {% if site.license_verify_url %}<p class="lic-more"><a href="{{ site.license_verify_url }}" target="_blank" rel="noopener">Verify this license with the California Board of Behavioral Sciences →</a></p>{% endif %}
+  </div>
+</section>
 <footer class="site">
   <div class="wrap frow">
-    {% assign legal_last = site.legal_name | split: " " | last %}<span id="license"><strong class="fname">{{ site.therapist_name }}{% if site.legal_name and site.legal_name != "" %} ({{ legal_last }}){% endif %}, {{ site.credential }} #{{ site.license }}</strong></span>
     <span>{{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}</span>
     <span><a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a></span>
     <span><a href="/fees/">Good Faith Estimate</a></span>

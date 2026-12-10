@@ -37,6 +37,12 @@ header.site{position:sticky;top:0;z-index:30;background:rgba(244,241,234,.92);-w
 .lic-link:hover{color:var(--forest);text-decoration:underline;text-underline-offset:3px;}
 .hp-cap .lic-link{color:var(--brass-deep);font-weight:600;}
 #license{scroll-margin-top:90px;}
+.lic-band{background:var(--card);border-top:1px solid var(--line);padding:44px 0;}
+.lic-band .lic-text{margin:0 0 10px;max-width:62ch;color:var(--ink-soft);}
+.lic-band .lic-text strong{color:var(--forest);}
+.lic-band .lic-more{margin:0;}
+.lic-band .lic-more a{font-weight:600;text-decoration:none;}
+.lic-band .lic-more a:hover{text-decoration:underline;text-underline-offset:3px;}
 .nav-links{display:flex;gap:14px;align-items:center;}
 .nav-links a{color:var(--ink-soft);text-decoration:none;white-space:nowrap;}
 .nav-links a:hover,.nav-links a.active{color:var(--forest);}

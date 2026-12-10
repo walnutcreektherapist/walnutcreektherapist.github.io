@@ -11,6 +11,9 @@ license: "46949"               # number only; the site prints it as "LMFT #46949
 # automatically, so the number never goes stale — no annual edit needed.
 # Format: YYYY-MM-DD. (Site rebuilds on every commit, incl. your weekly openings edit.)
 license_date: 2009-03-11
+# Public BBS record for this license; the "License" section above the footer links to it.
+# Click it after each renewal to confirm the link still works.
+license_verify_url: "https://search.dca.ca.gov/details/2001/LMFT/46949/f0cda9d878808f31b050018b9e4d4a93"
 
 phone: "(925) 315-8205"
 phone_e164: "+19253158205"
