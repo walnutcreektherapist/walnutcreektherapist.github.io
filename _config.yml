@@ -25,8 +25,9 @@ address:
 hours: "Weekdays, 9am to 5:45pm"
 # Session fees, in dollars — numbers only, no "$". Change these each January and
 # the Contact page fees and the whole Good Faith Estimate table on /fees/ update
-# themselves. (Also update the insurance answer in contact.html's FAQ and llms.txt,
-# which repeat the fees as plain text.)
+# themselves, as do the fee answers in every page's FAQ (they use [fee:individual]
+# and [fee:couples] placeholders). Only llms.txt repeats the fees as plain text —
+# update it by hand.
 fees:
   individual: 275
   couples: 305
@@ -102,8 +103,10 @@ privacy_effective_date: "December 3, 2026"
 # Must match the campaign name registered with Notifyre (10DLC).
 sms_campaign_name: "Walnut Creek Therapists Appointment and Form Reminders"
 
-# Legal-name disclosure (CAMFT). Leave blank until the court approves your name change.
-# When approved, set to "Matthew Lindgren" and a discreet footer line appears.
+# Legal name as filed with the BBS. BBS advertising rules (16 CCR 1811) require the
+# filed name alongside a former/professional name. When set, the footer license line
+# and Privacy page read "Matthew Rojo (Lindgren), LMFT" (the BBS's own example format).
+# Only the last word is shown, in parentheses. Leave blank to show the name alone.
 legal_name: "Matthew Lindgren"
 # Online couples classes — leave blank to hide; set a line of text to show it in the footer.
 couples_classes: 'Couples classes are coming soon — <a href="https://steadycouple.com/" target="_blank" rel="noopener">join the waitlist at steadycouple.com</a>.'
