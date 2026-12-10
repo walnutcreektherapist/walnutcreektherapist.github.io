@@ -5,7 +5,7 @@ url: "https://walnutcreektherapists.com"
 
 therapist_name: "Matthew Rojo"
 credential: "LMFT"
-license: "MFC46949"            # verify on CA BBS; your live site shows 46949
+license: "46949"               # number only; the site prints it as "LMFT #46949" (BBS dropped the MFC prefix)
 
 # Date you were licensed. The site computes your years of experience from this
 # automatically, so the number never goes stale — no annual edit needed.
