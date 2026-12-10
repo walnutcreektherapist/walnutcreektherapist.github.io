@@ -29,8 +29,8 @@ hours: "Weekdays, 9am to 5:45pm"
 # and [fee:couples] placeholders). Only llms.txt repeats the fees as plain text —
 # update it by hand.
 fees:
-  individual: 275
-  couples: 305
+  individual: 290
+  couples: 320
 
 # Standing-appointment openings. Update each week: change "as_of" and edit the slots.
 #
