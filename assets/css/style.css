@@ -219,6 +219,7 @@ a.review-card p{margin:0;color:var(--ink-soft);}
 .hero--photo{background:#E8EBE1;padding:64px 0;border-bottom:1px solid var(--line);}
 .hero--photo .hero-grid{grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;}
 .hero-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:44px 40px;}
+.hero-card .eyebrow{color:var(--forest);}  /* the tagline is a headline, not a section label */
 .hero-photo{margin:0;max-width:470px;width:100%;justify-self:end;}
 .hero-photo img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 30%;border-radius:4px;}
 .hero-photo .hp-cap{padding:14px 2px 0;}
