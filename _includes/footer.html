@@ -1,6 +1,6 @@
 <footer class="site">
   <div class="wrap frow">
-    {% assign legal_last = site.legal_name | split: " " | last %}<span><strong class="fname">{{ site.therapist_name }}{% if site.legal_name and site.legal_name != "" %} ({{ legal_last }}){% endif %}, {{ site.credential }} #{{ site.license }}</strong></span>
+    {% assign legal_last = site.legal_name | split: " " | last %}<span id="license"><strong class="fname">{{ site.therapist_name }}{% if site.legal_name and site.legal_name != "" %} ({{ legal_last }}){% endif %}, {{ site.credential }} #{{ site.license }}</strong></span>
     <span>{{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}</span>
     <span><a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a></span>
     <span><a href="/fees/">Good Faith Estimate</a></span>
