@@ -27,7 +27,7 @@ Nav, footer, contact card, FAQ, reviews, welcome, and all SEO/schema live in `_i
 - Official **Yelp badge**: paste the embed from biz.yelp.com into the marked slot in `_includes/reviews.html`.
 
 ## Confirm in _config.yml before launch
-- **license**: MFC46949 (your live site shows this) — verify on the CA BBS lookup.
+- **license**: 46949 (your live site shows this) — verify on the CA BBS lookup.
 - **phone**: (925) 315-8205 everywhere; retire the 415 number if dead.
 - **same_as**: add your exact Psychology Today and Facebook URLs.
 - **reviews.yelp_url / google_url / blurb**: confirm which Yelp listing holds your reviews and your current rating.
