@@ -1,7 +1,7 @@
 <section class="lic-band" id="license">
   <div class="wrap">
     {% assign legal_last = site.legal_name | split: " " | last %}<p class="eyebrow">License</p>
-    <p class="lic-text">{% if site.legal_name and site.legal_name != "" %}<strong>{{ site.therapist_name }}</strong> is my professional name; my license is held under my legal surname, {{ legal_last }}. I'm a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.{% else %}I'm <strong>{{ site.therapist_name }}</strong>, a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.{% endif %}</p>
+    <p class="lic-text">{% if site.legal_name and site.legal_name != "" %}<strong>{{ site.therapist_name }}</strong> is my professional name; my license is under my legal last name, {{ legal_last }}. I'm a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.{% else %}I'm <strong>{{ site.therapist_name }}</strong>, a Licensed Marriage and Family Therapist, California license <strong>{{ site.credential }} #{{ site.license }}</strong>, licensed since {{ site.license_date | date: "%Y" }}.{% endif %}</p>
     {% if site.license_verify_url %}<p class="lic-more"><a href="{{ site.license_verify_url }}" target="_blank" rel="noopener">Verify this license with the California Board of Behavioral Sciences →</a></p>{% endif %}
   </div>
 </section>
@@ -22,7 +22,7 @@
   menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');});});}
   var navCta=document.querySelector('.nav-cta');
   var hero=document.querySelector('.hero, .page-hero');
-  if(navCta && hero && 'IntersectionObserver' in window && window.matchMedia('(min-width:861px)').matches){
+  if(navCta && hero && 'IntersectionObserver' in window && window.matchMedia('(min-width:1141px)').matches){
     navCta.classList.add('nav-cta--hidden');
     new IntersectionObserver(function(es){es.forEach(function(e){navCta.classList.toggle('nav-cta--hidden', e.isIntersecting);});},{rootMargin:'-70px 0px 0px 0px'}).observe(hero);
   }
