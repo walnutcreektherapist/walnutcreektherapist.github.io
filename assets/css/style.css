@@ -14,7 +14,7 @@ html{scroll-behavior:smooth;}
 body{margin:0;background:var(--paper);color:var(--forest);font-family:var(--sans);font-size:var(--fs-base);line-height:1.65;-webkit-font-smoothing:antialiased;}
 
 /* TYPE SYSTEM — keep to this:
-   Sizes:   H1 (large) · every other heading (--fs-head) · everything else (--fs-base). No other font-size, except .brand-sub (the line under the name, in the header and the home photo caption).
+   Sizes:   H1 (large) · every other heading (--fs-head) · everything else (--fs-base). No other font-size, except .brand-sub (the line under the name in the header).
    Faces:   serif for H1/H2/H3 only; sans for everything else.
    Weights: sans 400 and 600 only.
    Colors on light: --walnut (H1 only) · --forest (H2/H3, names, bold) · --ink-soft (body, menu, labels, footer) · --brass-deep (links).
@@ -37,7 +37,6 @@ header.site{position:sticky;top:0;z-index:30;background:rgba(244,241,234,.92);-w
 /* Line under the name: the one deliberate exception to the three-size rule. */
 .brand-sub{font-weight:600;font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sage);white-space:nowrap;line-height:1;margin-top:5px;}
 .brand-sub a{color:inherit;text-decoration:underline;text-underline-offset:3px;}
-.hp-cap .brand-sub{color:var(--sage);margin:5px 0 7px;}
 /* Wide screens: the header spans the window, name at the left, menu at the right. */
 @media(min-width:1141px){header.site .nav{max-width:none;padding-left:32px;padding-right:32px;}}
 #license{scroll-margin-top:90px;}
