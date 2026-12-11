@@ -1,6 +1,7 @@
 :root{
   --paper:#F4F1EA; --card:#FBFAF6; --ink:#2A2723; --ink-soft:#5F5B52;
   --sage:#5C7460; --forest:#2F3D33; --brass:#A9762F; --brass-deep:#8E621F;
+  --walnut:#6B4A17;   /* page headlines (H1) only — deeper than the link brass on purpose */
   --line:#E2DCD0; --tick:rgba(92,116,96,.55);
   --maxw:1080px;
   --serif:"Spectral",Georgia,serif;
@@ -16,9 +17,9 @@ body{margin:0;background:var(--paper);color:var(--forest);font-family:var(--sans
    Sizes:   H1 (large) · every other heading (--fs-head) · everything else (--fs-base). No other font-size.
    Faces:   serif for H1/H2/H3 only; sans for everything else.
    Weights: sans 400 and 600 only.
-   Colors on light: --forest (headings, names, bold) · --ink-soft (body, menu, labels, footer) · --brass-deep (links).
+   Colors on light: --walnut (H1 only) · --forest (H2/H3, names, bold) · --ink-soft (body, menu, labels, footer) · --brass-deep (links).
    Colors on dark:  #EDE9DF (text) · #B5C4B7 (labels) · #E8C98A (links). */
-h1{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.01em;color:var(--forest);font-size:clamp(2.4rem,5vw,2.9rem);margin:0 0 22px;}
+h1{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.01em;color:var(--walnut);font-size:clamp(2.4rem,5vw,2.9rem);margin:0 0 22px;}
 h2,h3{font-family:var(--serif);font-weight:500;line-height:1.24;letter-spacing:-.005em;color:var(--forest);font-size:var(--fs-head);margin:0 0 10px;}
 
 a{color:var(--brass-deep);}
