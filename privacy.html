@@ -17,7 +17,7 @@ permalink: /privacy/
 <section class="band">
   <div class="wrap prose policy">
     <h2>Who we are</h2>
-    <p>This website is operated by {{ site.corporation }} (&ldquo;Walnut Creek Therapists,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;), the private therapy practice of {{ site.therapist_name }}, {{ site.credential }}, at {{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}. You can reach us at <a href="tel:{{ site.sms_phone_e164 }}">{{ site.sms_phone }}</a>.</p>
+    <p>This website is operated by {{ site.corporation }} (&ldquo;Walnut Creek Therapists,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;), the private therapy practice of {{ site.therapist_name }}, {{ site.credential }}, at {{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}. You can reach us at <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a>.</p>
     <p>This policy covers this website and how we communicate by phone, email, secure messaging, and text. If you become a client, your health information is also protected by our Notice of Privacy Practices under HIPAA and California law, which you receive at the start of treatment. Where the two differ, the Notice of Privacy Practices governs your health information.</p>
 
     <h2>Information we collect</h2>
@@ -32,6 +32,7 @@ permalink: /privacy/
     <p>We use your information only to respond to you, to schedule and provide care, to send appointment reminders and other practice communications you have agreed to receive, to handle billing, and to meet our legal and professional obligations.</p>
 
     <h2 id="sms">Mobile numbers and text messaging</h2>
+    <p>Our text messages come from {{ site.sms_phone }}. That number is for texting only; to reach us by phone, call <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a>.</p>
     <div class="gfe-notice">
       <p><strong>We do not sell, rent, or share your mobile phone number or your text messaging consent with any third parties or affiliates for marketing or promotional purposes.</strong></p>
       <p>Text messaging originator opt-in data and consent are not shared with any third parties, except the service providers that deliver our messages on our behalf (such as our texting and phone platform), and only as needed to send them. Those providers may not use your information for any other purpose.</p>
@@ -73,6 +74,6 @@ permalink: /privacy/
     <p>If we change this policy, we will post the new version here with a new effective date.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy: call <a href="tel:{{ site.sms_phone_e164 }}">{{ site.sms_phone }}</a>, or write to {{ site.title }}, {{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}.</p>
+    <p>Questions about this policy: call <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a>, or write to {{ site.title }}, {{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.zip }}.</p>
   </div>
 </section>
