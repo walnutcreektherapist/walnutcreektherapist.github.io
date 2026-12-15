@@ -17,6 +17,9 @@ license_verify_url: "https://search.dca.ca.gov/details/2001/LMFT/46949/f0cda9d87
 
 phone: "(925) 315-8205"
 phone_e164: "+19253158205"
+# Texting line (Notifier). Used on the Privacy and Text Messaging pages.
+sms_phone: "(925) 532-0555"
+sms_phone_e164: "+19255320555"
 booking_url: "https://walnutcreektherapists.clientsecure.me"
 
 address:
