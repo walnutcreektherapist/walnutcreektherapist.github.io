@@ -104,7 +104,7 @@ defaults:
       sitemap: false
 
 # Effective date shown on /privacy/ and /text-messaging/. Update it whenever you change either page.
-privacy_effective_date: "December 3, 2026"
+privacy_effective_date: "December 17, 2026"
 # Must match the campaign name registered with Notifyre (10DLC).
 sms_campaign_name: "Walnut Creek Therapists Appointment and Form Reminders"
 
