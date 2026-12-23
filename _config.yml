@@ -67,10 +67,11 @@ fees:
 #   NOT the consult scheduler. Don't swap them.
 openings:
   mode: "hybrid"
-  as_of: "Monday, December 21st"
+  as_of: "Tuesday, December 22nd"
   waitlist_url: "https://walnutcreektherapists.clientsecure.me/contact-widget"
   slots:
     - "Mondays at 11:30 am — every two weeks, starting January 11th"
+    - "Mondays at 12:45 pm — every two weeks, starting January 11th"
 
 # Paste your exact Psychology Today and Facebook URLs to finish consolidating your identity.
 same_as:
